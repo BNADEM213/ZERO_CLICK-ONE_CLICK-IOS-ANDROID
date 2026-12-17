@@ -64,7 +64,9 @@ python3 cvepack.py seal --dir ./lab_artifacts/run01 --out ./lab_artifacts/run01.
 # Engineering, Cryptography, and Safety Notice
  **Structure and Cryptography:** Clean separation across `core`, `payloads`, `net`, `modules`, and `chain`, structured `JSONL` logging, `SHA-256` integrity checks, `TLS 1.2+` transport encryption (`ECDSA P-256` certificates with `SAN` verification), `HMAC-SHA256` request signing with time windows and replay protection, rate limiting, `CIDR` allowlisting, and archive sealing via `--seal` using `scrypt` and `AES-256-GCM`.
 * **Authorized Lab Use Only:** Running these tools outside a strictly isolated lab or against unauthorized systems, networks, or accounts poses severe risks including service disruption, data exposure, unintended `WAN` exposure, and serious legal liability. Restrict all runs to an isolated, legally authorized lab.
-<img width="110" height="211" alt="4" src="https://github.com/user-attachments/assets/2664e5fc-ffa1-4a81-ba66-85cd8338c7e5" />
-<img width="92" height="62" alt="3" src="https://github.com/user-attachments/assets/57707a6d-613c-4b92-844d-9b4a71a21563" />
-<img width="79" height="398" alt="2" src="https://github.com/user-attachments/assets/02b431b4-479e-4914-935f-89e1a3b3b2bc" />
-<img width="495" height="440" alt="5" src="https://github.com/user-attachments/assets/693d4830-73ce-4195-a5e6-335b5f7c8112" />
+<img width="79" height="398" alt="2" src="https://github.com/user-attachments/assets/3e39433f-08f2-4a0b-995e-7127daca37ff" />
+<img width="174" height="209" alt="1" src="https://github.com/user-attachments/assets/caccf5cd-87d6-4630-8240-9f4093aea7d5" />
+<img width="495" height="455" alt="6" src="https://github.com/user-attachments/assets/e6383a77-9271-40f1-bf88-0b022774312f" />
+<img width="484" height="440" alt="5" src="https://github.com/user-attachments/assets/8b675cc8-25d5-4daa-aeb9-d79dcdf945f0" />
+<img width="110" height="211" alt="4" src="https://github.com/user-attachments/assets/6fe217f4-f878-4f35-9891-358b663dcdae" />
+<img width="92" height="62" alt="3" src="https://github.com/user-attachments/assets/3f09b817-a5aa-4104-abdc-e2188138c46f" />
