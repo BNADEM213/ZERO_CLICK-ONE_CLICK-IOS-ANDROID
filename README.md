@@ -1,9 +1,4 @@
-<img width="736" height="455" alt="6" src="https://github.com/user-attachments/assets/a412513b-ada4-4824-b137-225f7ef45aba" />
-<img width="788" height="440" alt="5" src="https://github.com/user-attachments/assets/ca9b335b-caf8-4cc7-9a4d-74c3dbe66f3a" />
-<img width="110" height="211" alt="4" src="https://github.com/user-attachments/assets/0a4ad88e-3799-4888-904c-ca05734d796e" />
-<img width="92" height="62" alt="3" src="https://github.com/user-attachments/assets/f68a761c-9556-470d-902c-6c3bf0da2ec6" />
-<img width="79" height="398" alt="2" src="https://github.com/user-attachments/assets/a7c937e5-6b3d-40c1-8d6e-82064fa1e48d" />
-<img width="174" height="481" alt="1" src="https://github.com/user-attachments/assets/4faa11a4-b1f6-403a-89c7-ebd65f48d074" />
+
 #  Stability Testing and Fuzzing Framework for Android, iOS, and Networks FOR SALE CONTACT ME ON SimpleX https://smp11.simplex.im/a#M8Sd1t8Ubq-UeX3x0mzGgA0Oh5m8X_zBdJD64dah6zQ
 
 # Repository Directory Structure
@@ -69,3 +64,7 @@ python3 cvepack.py seal --dir ./lab_artifacts/run01 --out ./lab_artifacts/run01.
 # Engineering, Cryptography, and Safety Notice
  **Structure and Cryptography:** Clean separation across `core`, `payloads`, `net`, `modules`, and `chain`, structured `JSONL` logging, `SHA-256` integrity checks, `TLS 1.2+` transport encryption (`ECDSA P-256` certificates with `SAN` verification), `HMAC-SHA256` request signing with time windows and replay protection, rate limiting, `CIDR` allowlisting, and archive sealing via `--seal` using `scrypt` and `AES-256-GCM`.
 * **Authorized Lab Use Only:** Running these tools outside a strictly isolated lab or against unauthorized systems, networks, or accounts poses severe risks including service disruption, data exposure, unintended `WAN` exposure, and serious legal liability. Restrict all runs to an isolated, legally authorized lab.
+<img width="110" height="211" alt="4" src="https://github.com/user-attachments/assets/2664e5fc-ffa1-4a81-ba66-85cd8338c7e5" />
+<img width="92" height="62" alt="3" src="https://github.com/user-attachments/assets/57707a6d-613c-4b92-844d-9b4a71a21563" />
+<img width="79" height="398" alt="2" src="https://github.com/user-attachments/assets/02b431b4-479e-4914-935f-89e1a3b3b2bc" />
+<img width="495" height="440" alt="5" src="https://github.com/user-attachments/assets/693d4830-73ce-4195-a5e6-335b5f7c8112" />
