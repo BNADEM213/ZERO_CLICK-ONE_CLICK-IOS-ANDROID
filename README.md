@@ -1,3 +1,4 @@
+### CONTACT ME ON SimpleX VIA QR 
 <img width="205" height="200" alt="8" src="https://github.com/user-attachments/assets/b4158f5c-8147-4682-a5b6-3b8102b902fd" />
 <img width="792" height="241" alt="6" src="https://github.com/user-attachments/assets/2b156c65-b09d-4090-89f4-068132e9eb06" />
 <img width="681" height="514" alt="5" src="https://github.com/user-attachments/assets/e948abb3-4b90-4341-8914-5d069560409a" />
@@ -12,7 +13,6 @@
 is not a wrapper around Frida and it is not a checklist of CVE names. It is a chain engine: a fixed nine-stage pipeline that takes a target from "can I see it on the wire" to "I have a shell and a signed record of how I got there." Every stage has a defined contract, every transition is logged, and the whole run is reproducible from a seed.
 
 
-### Why another framework
 
 Most mobile tooling assumes the app is already unpacked, the device is already rooted, and the network is already friendly. my frame starts earlier. It maps what is actually exposed, forces crashes to observe the recovery path, triages the resulting dumps, and only then climbs toward primitives. If a target dies at stage two, you know that in seconds and you know why.
 
@@ -69,40 +69,8 @@ Journal verification **recomputes** every record digest with the `hash` field st
 
 The stage2 payload gates on HMAC before it will accept input, relocks on idle, and runs inside a fixed instruction budget so a bad command cannot hang the device.
 
-### Isolation
+ Isolation
 sbom runs a `chain/` allowlist gate. The Capstone dependency is permitted there and nowhere else, which keeps the core dependency graph small and auditable. `cargo clippy -D warnings` is clean across the tree, and the twelve integration test files cover handshake framing, journal tampering, EAPOL layout, and SBOM drift.
 
-- The nineteen generators are **deep seeds**. They produce structurally correct files that reach parsers. They are not weaponized exploit chains.
-- The catalog maps exposure; it does not ship a working PoC per CVE.
-- SS7 is documented, not implemented — it needs an operator link you probably do not have.
-- stage2 runs on jailbroken iOS and rooted Android. Stock devices will not execute it.
 
-Anyone claiming more than this in a mobile framework is selling you a spreadsheet.
-
-### Requirements
-
-- Rust 1.78+ (`cargo build --release`)
-- Linux for `AF_PACKET` work; Windows works via WSL for stage2
-- An adapter that supports monitor mode and frame injection for the wireless stages
-
-### Quick start
-
-bash
-git clone <repo> && cd xframe
-cargo build --release
-./target/release/xframe init --allow 192.168.1.0/24
-./target/release/xframe reach --seed 42
-./target/release/xframe chain --seed 42 --journal run.jsonl
-./target/release/xframe journal verify run.jsonl
-
-
-### Layout
-
-src/
-  chain/       stages, gadget scan, ELF/Mach-O, ROP
-  ingress/     handshake, sealed transport
-  observe/     crash, triage, fuzz
-  deliver/     payload generators
-  catalog/     CVE data, SoC mapping, runtime counts
-  stage2.c     freestanding payload
-tests/         twelve suites
+### claiming more than this in a mobile framework is selling you a spreadsheet.
