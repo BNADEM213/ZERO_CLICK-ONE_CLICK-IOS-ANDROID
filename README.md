@@ -1,3 +1,12 @@
+<img width="792" height="241" alt="6" src="https://github.com/user-attachments/assets/2b156c65-b09d-4090-89f4-068132e9eb06" />
+<img width="681" height="514" alt="5" src="https://github.com/user-attachments/assets/e948abb3-4b90-4341-8914-5d069560409a" />
+<img width="116" height="127" alt="4" src="https://github.com/user-attachments/assets/d835cfc6-e244-4d12-8a0c-48ea6279974c" />
+<img width="128" height="233" alt="3" src="https://github.com/user-attachments/assets/abfcba93-3090-4f6d-9f20-c7d5ee50027e" />
+<img width="153" height="464" alt="2" src="https://github.com/user-attachments/assets/20ba5821-cc27-4a62-9c70-e117c0936caf" />
+<img width="123" height="329" alt="1" src="https://github.com/user-attachments/assets/233cf8d7-c106-411a-963c-53e953397119" />
+<img width="714" height="248" alt="7" src="https://github.com/user-attachments/assets/41a51b3e-c811-4314-902b-ea4bf2cd9354" />
+
+
 **A deterministic, cryptographically sealed attack-surface framework for iOS and Android.**
 is not a wrapper around Frida and it is not a checklist of CVE names. It is a chain engine: a fixed nine-stage pipeline that takes a target from "can I see it on the wire" to "I have a shell and a signed record of how I got there." Every stage has a defined contract, every transition is logged, and the whole run is reproducible from a seed.
 
