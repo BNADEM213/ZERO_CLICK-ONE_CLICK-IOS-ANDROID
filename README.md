@@ -96,15 +96,3 @@ src/
   catalog/     CVE data, SoC mapping, runtime counts
   stage2.c     freestanding payload
 tests/         twelve suites
-
-# Pricing
-
-| Tier | Price | Scope |
-|---|---|---|
-| Indie / personal | **$200** | One developer, non-commercial and personal assessments |
-| Team | **$599** | Up to 5 seats, internal use, one organisation |
-| Commercial / consultancy | **$1,490** | Unlimited internal seats, billable client engagements, deliverable embedding |
-| Enterprise | **$3,900** | Above plus 6 months of fixes |
-| Exclusive transfer | **$12,000–18,000** | Full IP |
-
-Add-ons: **$250/h** for custom chain work, **$99** for a preconfigured monitor-mode adapter.
